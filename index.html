@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video Game Sales Analytics</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <header>
+    <h1>Video Game Sales Analytics</h1>
+    
+</header>
+
+<main>
+    <section class="filters">
+        <h2>Explore the Data</h2>
+        <p>Interactive analysis of global video game sales.</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h3>Total Games</h3>
+            <p id="totalGames">Loading...</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Global Sales</h3>
+            <p id="totalSales">Loading...</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Number of Genres</h3>
+            <p id="totalGenres">Loading...</p>
+        </div>
+    </section>
+
+    <section class="charts">
+    
+
+    <h3>Which video game genres generate the most global sales?</h3>
+
+    <p>
+        Comparing global sales across genres helps identify
+        the strongest-performing segments of the gaming market.
+    </p>
+
+    <svg id="salesChart" width="900" height="450"></svg>
+</section>
+<section class="charts">
+    
+
+    <h3>How have global video game sales changed over time?</h3>
+
+    <p>
+        This analysis tracks annual global sales to identify
+        growth, declines, and major changes in the gaming industry.
+    </p>
+
+    <canvas id="yearChart" width="900" height="450"></canvas>
+</section>
+<section class="charts">
+    
+
+    <h3>Which gaming platforms have generated the most global sales?</h3>
+
+    <p>
+        Comparing platform sales helps identify the hardware platforms
+        that have captured the largest share of the gaming market.
+    </p>
+
+    <div style="height: 450px;">
+        <canvas id="platformChart"></canvas>
+    </div>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
